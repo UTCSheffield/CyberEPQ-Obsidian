@@ -1,13 +1,11 @@
 ### Get On With It
 
 ### What does your plan say you are doing?
-
+<!--
 * Do that & update your plan/GANTT to record progress\.
 * Can’t do that: Change your plan/GANTT (record what the new plan is, why you changed it and how you know it was successful in the next Review form so you don't forget)
 
----
-
-
+-->
 
 ```mermaid
 flowchart
