@@ -3,7 +3,28 @@
 ### What does your plan say you are doing?
 
 * Do that & update your plan/GANTT to record progress\.
-* Can’t do that: Change your plan/GANTT (recording what the new plan is and why you changed it in the the next Review form)
+* Can’t do that: Change your plan/GANTT (record what the new plan is, why you changed it and how you know it was successful in the next Review form so you don't forget)
+
+---
+
+
+
+```mermaid
+flowchart
+
+	task(What does your plan say you are doing?)
+	can{Can you do that?}
+	task-->can	
+	can -- Yes --> do
+	can -- No --> change
+	do(Do that & update your plan/GANTT to record progress)
+	change(Change your plan/GANTT)
+	record(Record what the new plan is, why you changed it and how you know it was successful in the next Review form so you don't forget)
+	change-->record
+	record-->task
+	do-->task	
+```
+
 
 ---
 
