@@ -2,5 +2,17 @@
   "foldersToScan": [
     "Lessons"
   ],
-  "ignoredFolders": []
+  "ignoredFolders": [],
+  "disableAutomaticUpdates": false,
+  "showRefreshButton": true,
+  "hideQueryText": true,
+  "foldersToForceUpdate": [],
+  "forceUpdateTriggers": [],
+  "showErrorNotifications": true,
+  "debugLogging": false,
+  "addTrailingNewline": false,
+  "linkFormat": "shortest",
+  "enableDataviewJS": true,
+  "skipQueriesWithUnresolvedReferences": true,
+  "updateQueriesOnRename": true
 }

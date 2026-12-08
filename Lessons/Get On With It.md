@@ -25,7 +25,6 @@ flowchart
 
 
 ---
-
 ###  Can you answer your question yet?
   * What info do you not have?
     * Find it and add it to where you are recording your info sources
