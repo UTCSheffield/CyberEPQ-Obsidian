@@ -11,8 +11,8 @@
 - [ ] Week 11 [[6 - ROIP & Meetings]] 7 days
 - [ ] Week 12 [[7 - PPA & Planning]] 7 days
 - [ ] Week 13 [[8 - PPB Meetings]] 7 days
-- [ ] Week 14 [[9 - Get On With It]] 7 days
-- [ ] Week 15  7 days
+- [ ] Week 14 [[8 - PPB Meetings]] 7 days
+- [ ] Week 15 [[9 - Get On With It]] 7 days
 - [ ] Week 16   🛫 2027-01-03 7 days
 - [ ] Week 17 [[10 - Planning Review]] 7 days
 - [ ] Week 18 [[11 - Essay Intro Exercise]] 7 days
