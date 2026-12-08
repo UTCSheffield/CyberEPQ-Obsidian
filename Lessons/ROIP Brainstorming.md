@@ -10,7 +10,7 @@ Brainstorm ideas / No bad ideas at this stage
 
 ## Mind Map Exercise
 
-![[ROIP Brainstorm Mindmap]]
+![[ROIP Brainstorm Mindmap Template]]
 
 ---
 ## Mindmapping

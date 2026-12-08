@@ -1,13 +1,14 @@
 ---
-title: "About CIISec"
-source: "https://www.ciisec.org/about/"
+title: About CIISec
+source: https://www.ciisec.org/about/
 author:
   - "[[Superseed]]"
 published: 2023-10-04
 created: 2025-07-23
-description: "CIISec provides a universally accepted focal point for the cyber and information security profession. It is an independent not-for-profit body."
+description: CIISec provides a universally accepted focal point for the cyber and information security profession. It is an independent not-for-profit body.
 tags:
-  - "clippings"
+  - clippings
+was_it_useful: Yes, our first test
 ---
 ## CIISec
 

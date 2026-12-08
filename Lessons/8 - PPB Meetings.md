@@ -3,6 +3,10 @@
 
 ---
 
+![[Titles 2026-27]]
+
+---
+
 ## PPA thoughts
 
 - Make sure you fill in the Date on PPA
@@ -10,6 +14,7 @@
 - Deadline for this is Midnight Friday.
 
 ---
+
 ### GANTT thoughts
 
 - **The project is only 8 weeks long.**
@@ -23,7 +28,6 @@
 - Make sure I've filled in the Date on PPB
 - Copy your Current title in to the "**Extended Project working title**" on page 6 of the Prod Log.
 - If we don't do the meeting  now I will try to grab a chat as soon as T have your work but i may just fill PPB without you.
-
 
 ---
 
