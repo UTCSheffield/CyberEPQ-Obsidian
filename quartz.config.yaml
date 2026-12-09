@@ -1,0 +1,9 @@
+extends: default  # Inherit all Quartz defaults, only override below
+
+configuration:
+  pageTitle: "Sheffield UTC Cyber EPQ"  # Change this to your site title
+
+plugins:
+  - source: github:jace/quartz5-plugin-readme-as-index
+    enabled: true
+    order: 1
