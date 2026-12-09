@@ -1,3 +1,5 @@
-# CyberEPQ-Obsidian
+# OLP CyberEPQ
 
-CyberEPQ as taught at UTC Sheffield OLP with research and planning tools built in using Obsidian.
+CyberEPQ as taught at [UTC Sheffield Olympic Legacy Park](https://www.utcsheffieldolp.org.uk/). 
+
+With Lessons, research and planning tools built using Obsidian. Hosted @ [https://olp-cyberepq.netlify.app/](https://olp-cyberepq.netlify.app/)
