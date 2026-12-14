@@ -8,7 +8,7 @@
 - [ ] Mid Project Review 📅 2027-02-14
 - [ ] Essay Draft ⏳ 2027-02-01  4w
 - [ ] Draft Presentation  📅 2027-03-07
-- [ ] Presentation Upload  📅 2027-03-09
+- [ ] Presentation Upload  📅 2027-03-08
 - [ ] End of Project Paperwork Upload  📅 2027-03-08
 - [ ] Essay Upload  📅 2027-03-08
 - [ ] Full Project Submission  📅 2027-03-15

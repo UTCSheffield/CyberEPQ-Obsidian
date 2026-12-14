@@ -27,10 +27,3 @@ You can rehearse in the maker lab with our presentation setup
 
 ![[Teams Assignment CyberEPQ Full Project]]
 
-#### Deadline : Presentation & Record – Part A : Sun 28/06/2026
-
----
-
-## Deadline Dates
-
-![[Deadlines - Extended Cohort]]

@@ -70,4 +70,4 @@ Each paragraph in your main body should be structured like this:
 
 ### Deadlines
 
-![[Deadlines - Extended Cohort]]
+![[Deadlines]]

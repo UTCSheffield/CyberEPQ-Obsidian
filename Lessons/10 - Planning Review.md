@@ -25,8 +25,8 @@
 ### Update your plan / GANTT
 	
  - This should be Version 2 (In a tab at the bottom)
- - Make sure you it reflections where you are up to and what new ideas you have for timeings and tasks.
- - Make sure you "Planning Review" refers to your revised GANTT
+ - Make sure it reflection where you are up to and what new ideas you have for timings and tasks.
+ - Make sure you "Planning Review" refers to version to of your revised Gantt
 
 ---
 

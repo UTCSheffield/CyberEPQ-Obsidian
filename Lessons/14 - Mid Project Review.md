@@ -26,7 +26,7 @@
 
 ### After the Mid Project Review .... 
 
-#### Make a Version 34of the GANTT worksheet
+#### Make a Version 4 of the GANTT worksheet
 You want to be working on version 4 (marking stuff,  off modifying timing etc.) "Mid Project Review" to the End
 
 ---
@@ -41,4 +41,4 @@ You want to be working on version 4 (marking stuff,  off modifying timing etc.) 
 
 ### Deadlines
 
-![[Deadlines - Extended Cohort]]
+![[Deadlines]]
