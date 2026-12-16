@@ -1,3 +1,6 @@
+
+## Deadlines
+
 <!-- QueryToSerialize: TABLE WITHOUT ID regexreplace( regexreplace( t.text, "\\s*[📅⏳🛫➕✅]\\s*\\d{4}-\\d{2}-\\d{2}", "" ), "\\s*[^A-Za-z0-9)\\]]+$", "" ) AS "Task", dateformat(t.due, "cccc d MMMM yyyy") AS "Due" FROM "Planning/1 Year/Project Execution" FLATTEN file.tasks AS t WHERE !t.completed AND t.due AND t.due > date(today) SORT t.due ASC -->
 <!-- SerializedQuery: TABLE WITHOUT ID regexreplace( regexreplace( t.text, "\\s*[📅⏳🛫➕✅]\\s*\\d{4}-\\d{2}-\\d{2}", "" ), "\\s*[^A-Za-z0-9)\\]]+$", "" ) AS "Task", dateformat(t.due, "cccc d MMMM yyyy") AS "Due" FROM "Planning/1 Year/Project Execution" FLATTEN file.tasks AS t WHERE !t.completed AND t.due AND t.due > date(today) SORT t.due ASC -->
 
